@@ -13,5 +13,10 @@ For mobile
 Then 
 ****react-native run-android****
 
+![Socket Io](https://raw.githubusercontent.com/zidniryi/BasicSocketIo_ReactNative_Node/master/ss/Screen%20Shot%202019-08-15%20at%2017.08.57.png)
+
+![](https://raw.githubusercontent.com/zidniryi/BasicSocketIo_ReactNative_Node/master/ss/Screen%20Shot%202019-08-15%20at%2019.20.00.png)
+
+![basic socket io](https://raw.githubusercontent.com/zidniryi/BasicSocketIo_ReactNative_Node/master/ss/ss.jpg)
 
 
